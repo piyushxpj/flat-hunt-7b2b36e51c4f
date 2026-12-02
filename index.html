@@ -5,160 +5,184 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="color-scheme" content="light dark">
-<title>1BHK leads</title>
+<title>Flat hunt</title>
 <style>
+/* Tokens: one tinted neutral ramp (hue 85), status hues used only for status. */
 :root {
-  --bg: oklch(0.985 0.003 90);
-  --surface: oklch(1 0 0);
-  --text: oklch(0.22 0.01 90);
-  --muted: oklch(0.5 0.01 90);
-  --line: oklch(0.22 0.01 90 / 0.1);
-  --accent: oklch(0.45 0.16 265);
-  --accent-soft: oklch(0.45 0.16 265 / 0.1);
-  --shadow: 0 0 0 1px oklch(0 0 0 / 0.06), 0 1px 2px oklch(0 0 0 / 0.04), 0 4px 12px oklch(0 0 0 / 0.04);
-  --shadow-hover: 0 0 0 1px oklch(0 0 0 / 0.1), 0 2px 4px oklch(0 0 0 / 0.05), 0 8px 24px oklch(0 0 0 / 0.08);
-  --new: oklch(0.5 0.17 255);
-  --short: oklch(0.5 0.14 150);
-  --contact: oklch(0.52 0.13 75);
-  --drop: oklch(0.5 0.17 25);
-  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --color-bg: oklch(0.975 0.004 85);
+  --color-surface: oklch(1 0 0);
+  --color-text: oklch(0.21 0.01 85);
+  --color-text-secondary: oklch(0.48 0.012 85);
+  --color-border: oklch(0.21 0.01 85 / 0.1);
+  --color-control-hover: oklch(0.21 0.01 85 / 0.06);
+  --color-focus: oklch(0.5 0.17 255);
+  --status-new: oklch(0.62 0.01 85);
+  --status-shortlisted: oklch(0.55 0.13 155);
+  --status-contacted: oklch(0.6 0.13 75);
+  --status-dropped: oklch(0.55 0.15 25);
+  --shadow-card: 0 0 0 1px oklch(0 0 0 / 0.05), 0 1px 2px oklch(0 0 0 / 0.04);
+  --shadow-card-hover: 0 0 0 1px oklch(0 0 0 / 0.08), 0 2px 6px oklch(0 0 0 / 0.05), 0 8px 24px oklch(0 0 0 / 0.06);
+
+  --text-caption: 0.8125rem;   /* 13 */
+  --text-body: 1rem;           /* 16 */
+  --text-title: 1.5rem;        /* 24 */
+  --text-display: 2rem;        /* 32 */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: oklch(0.17 0.005 90);
-    --surface: oklch(0.22 0.005 90);
-    --text: oklch(0.95 0.005 90);
-    --muted: oklch(0.7 0.01 90);
-    --line: oklch(1 0 0 / 0.1);
-    --accent: oklch(0.75 0.12 265);
-    --accent-soft: oklch(0.75 0.12 265 / 0.16);
-    --shadow: 0 0 0 1px oklch(1 0 0 / 0.08);
-    --shadow-hover: 0 0 0 1px oklch(1 0 0 / 0.18), 0 8px 24px oklch(0 0 0 / 0.3);
-    --new: oklch(0.78 0.12 255);
-    --short: oklch(0.78 0.13 150);
-    --contact: oklch(0.82 0.12 80);
-    --drop: oklch(0.75 0.14 25);
+    --color-bg: oklch(0.18 0.006 85);
+    --color-surface: oklch(0.225 0.007 85);
+    --color-text: oklch(0.95 0.006 85);
+    --color-text-secondary: oklch(0.72 0.01 85);
+    --color-border: oklch(1 0 0 / 0.1);
+    --color-control-hover: oklch(1 0 0 / 0.07);
+    --color-focus: oklch(0.78 0.12 255);
+    --status-new: oklch(0.6 0.01 85);
+    --status-shortlisted: oklch(0.78 0.13 155);
+    --status-contacted: oklch(0.82 0.12 80);
+    --status-dropped: oklch(0.74 0.14 25);
+    --shadow-card: 0 0 0 1px oklch(1 0 0 / 0.08);
+    --shadow-card-hover: 0 0 0 1px oklch(1 0 0 / 0.18), 0 8px 24px oklch(0 0 0 / 0.35);
   }
 }
+
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
 body {
-  background: var(--bg); color: var(--text);
-  font: 400 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  background: var(--color-bg); color: var(--color-text);
+  font: 400 var(--text-body)/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: transparent;
 }
-main { max-width: 1120px; margin-inline: auto; padding: 48px 20px 80px; }
-header { margin-bottom: 28px; }
-h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 650; text-wrap: balance; }
-.sub { color: var(--muted); font-size: 14px; margin-top: 6px; font-variant-numeric: tabular-nums; }
+main { max-width: 1040px; margin-inline: auto; padding: var(--space-7) var(--space-4) var(--space-7); }
+@media (min-width: 640px) { main { padding-inline: var(--space-5); } }
 
-.filters { display: flex; flex-direction: column; gap: 4px; margin-bottom: 24px; }
-.group { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
-.group-label { font-size: 12px; color: var(--muted); width: 52px; }
-.chip {
-  font: inherit; font-size: 14px; line-height: 1; color: var(--text);
+/* Header: title, then one quiet line. */
+header { margin-block-end: var(--space-5); }
+h1 { font-size: var(--text-title); line-height: 1.2; letter-spacing: -0.02em; font-weight: 600; text-wrap: balance; }
+.sub { margin-block-start: var(--space-1); font-size: var(--text-caption); line-height: 1.4; color: var(--color-text-secondary); font-variant-numeric: tabular-nums; }
+
+/* Filters: two small segmented groups and one select, grouped by space. */
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); margin-block-end: var(--space-5); }
+.seg { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.chip, .select {
+  font: inherit; font-size: var(--text-caption); line-height: 1.4; color: var(--color-text-secondary);
   background: transparent; border: 1px solid transparent; border-radius: 999px;
-  min-height: 36px; padding: 0 12px; cursor: pointer;
-  transition: background-color 150ms var(--ease), color 150ms var(--ease), transform 150ms var(--ease);
+  min-height: 32px; padding: 0 var(--space-3); cursor: pointer;
+  transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out), transform 150ms var(--ease-out);
 }
-.chip[aria-pressed="true"] { background: var(--text); color: var(--bg); }
-.chip:active { transform: scale(0.96); }
-@media (hover: hover) { .chip[aria-pressed="false"]:hover { background: var(--line); } }
-@media (pointer: coarse) { .chip { min-height: 44px; padding: 0 14px; } }
+.chip[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); font-weight: 500; }
+.chip:active, .select:active { transform: scale(0.97); }
+.select { border-color: var(--color-border); padding-inline-end: var(--space-2); color: var(--color-text); }
+@media (hover: hover) {
+  .chip[aria-pressed="false"]:hover, .select:hover { background: var(--color-control-hover); color: var(--color-text); }
+}
+@media (pointer: coarse) { .chip, .select { min-height: 44px; padding-inline: var(--space-4); } .select { padding-inline-end: var(--space-3); } }
+.chip:focus-visible, .select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 
-.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); list-style: none; padding: 0; }
+/* Cards */
+.grid { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); list-style: none; padding: 0; }
 .card {
-  position: relative; display: flex; flex-direction: column; gap: 14px;
-  background: var(--surface); border: 1px solid transparent; border-radius: 16px; padding: 20px;
-  box-shadow: var(--shadow);
-  transition: box-shadow 180ms var(--ease), transform 160ms var(--ease), opacity 180ms var(--ease);
+  display: flex; flex-direction: column; height: 100%; min-height: 148px;
+  padding: var(--space-5); border: 1px solid transparent; border-radius: 16px;
+  background: var(--color-surface); box-shadow: var(--shadow-card);
+  color: inherit; text-decoration: none;
+  transition: box-shadow 180ms var(--ease-out), transform 150ms var(--ease-out);
 }
-.card:active { transform: scale(0.99); }
-@media (hover: hover) { .card:hover { box-shadow: var(--shadow-hover); } }
-.card:has(.go:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
-.card.dropped { opacity: 0.5; }
-.top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
-.status { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
-.status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
-.s-New { color: var(--new); } .s-Shortlisted { color: var(--short); } .s-Contacted { color: var(--contact); } .s-Dropped { color: var(--drop); }
-.rent { font-size: 28px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 650; font-variant-numeric: tabular-nums; }
-.rent small { font-size: 14px; font-weight: 400; color: var(--muted); letter-spacing: 0; }
-.title { font-size: 15px; line-height: 1.4; text-wrap: pretty; }
-.go { color: inherit; text-decoration: none; }
-.go::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
-.go:focus-visible { outline: none; }
-dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; font-size: 14px; margin-top: auto; }
-dt { color: var(--muted); } dd { text-align: end; font-variant-numeric: tabular-nums; }
-.foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
-.map { position: relative; z-index: 1; color: var(--accent); text-decoration: none; padding: 8px 10px; margin: -8px -10px; border-radius: 8px; }
-@media (hover: hover) { .map:hover { background: var(--accent-soft); } }
-.map:focus-visible { outline: 2px solid var(--accent); }
-.empty { color: var(--muted); padding: 48px 0; text-align: center; }
+.card:active { transform: scale(0.985); }
+.card:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+@media (hover: hover) { .card:hover { box-shadow: var(--shadow-card-hover); } }
+.dropped { background: transparent; box-shadow: none; border-color: var(--color-border); }
+.dropped .rent { color: var(--color-text-secondary); text-decoration: line-through; text-decoration-thickness: 1px; }
+
+.row { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); }
+.rent { font-size: var(--text-display); line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; font-variant-numeric: tabular-nums; }
+.status { display: inline-flex; align-items: center; gap: 6px; padding-block-start: 10px; font-size: var(--text-caption); line-height: 1.4; color: var(--status-new); }
+.status::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.s-Shortlisted { color: var(--status-shortlisted); } .s-Contacted { color: var(--status-contacted); } .s-Dropped { color: var(--status-dropped); }
+.status span:not(.sr) { color: var(--color-text-secondary); }
+.where { margin-block-start: var(--space-3); font-size: var(--text-body); line-height: 1.4; font-weight: 500; }
+.loc { margin-block-start: 2px; font-size: var(--text-caption); line-height: 1.4; color: var(--color-text-secondary); text-wrap: pretty; }
+.meta { margin-block-start: auto; padding-block-start: var(--space-4); font-size: var(--text-caption); line-height: 1.4; color: var(--color-text-secondary); font-variant-numeric: tabular-nums; text-wrap: pretty; }
+#count { margin-block-end: var(--space-4); }
+.meta span { white-space: nowrap; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.empty { padding-block: var(--space-7); text-align: center; color: var(--color-text-secondary); }
+.empty button { margin-block-start: var(--space-3); }
 @media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; } }
+@media (forced-colors: active) { .card { border-color: CanvasText; } .status::before { forced-color-adjust: none; } }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <h1>1BHK leads</h1>
-    <p class="sub" id="sub">Updated 2 Dec 2026, 3:03 PM IST</p>
+    <h1>Flat hunt</h1>
+    <p class="sub">1BHK leads · Updated 2 Dec, 3:11 PM IST</p>
   </header>
-  <div class="filters" id="filters" role="group" aria-label="Filters"></div>
+  <div class="filters" id="filters"></div>
+  <p class="sub count" id="count" role="status"></p>
   <ul class="grid" id="grid"></ul>
-  <p class="empty" id="empty" hidden>No leads match these filters.</p>
+  <div class="empty" id="empty" hidden>
+    <p>No flats match these filters.</p>
+    <button class="chip" id="reset" type="button" aria-pressed="false">Clear filters</button>
+  </div>
 </main>
-<script id="data" type="application/json">{"updated":"2 Dec 2026, 3:03 PM IST","leads":[{"id":"https://app.notion.com/4294f519f42c8156bc30c4d7ec55c22c","title":"1 BHK semi, 540 sqft, Appareddipalya near ESI","area":"Indiranagar","rent":16000,"rentLabel":"₹16,000","deposit":"₹60,000","furnishing":"Semi","size":"540 sqft","floor":"2 of 3","available":"31 Dec","posted":"12 Nov","postedRaw":"2026-11-12","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-16000/8a9f91038f77a241018f77a8fb80009f/detail","maps":"https://www.google.com/maps?q=12.971488,77.63680649999999","band":"u25"},{"id":"https://app.notion.com/42a4f519f42c81ffbd69e84c970e3558","title":"1 BHK semi, 500 sqft, HAL 3rd Stage Kodihalli","area":"Kodihalli","rent":17000,"rentLabel":"₹17,000","deposit":"₹60,000","furnishing":"Semi","size":"500 sqft","floor":"1 of 5","available":"Now","posted":"23 Nov","postedRaw":"2026-11-23","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/21475225-500-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c819a8ff6cfb1de500d75","title":"1 BHK semi, 400 sqft, HAL 3rd Stage Kodihalli","area":"Kodihalli","rent":18000,"rentLabel":"₹18,000","deposit":"₹70,000","furnishing":"Semi","size":"400 sqft","floor":"4 of 4","available":"Now","posted":"15 Nov","postedRaw":"2026-11-15","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-kodihalli-bangalore-for-rs-18000/8a9f913872ffdcbe01730085ded14759/detail","maps":"https://www.google.com/maps?q=12.963530583175753,77.64872420579195","band":"u25"},{"id":"https://app.notion.com/4294f519f42c81bd8943c6d8ae1f09b8","title":"1 BHK unfurnished, 550 sqft, H Colony Navavillas","area":"Indiranagar","rent":18000,"rentLabel":"₹18,000","deposit":"₹1,20,000","furnishing":"Unfurnished","size":"550 sqft built-up / 480 sqft carpet","floor":"2 of 3","available":"Now","posted":"28 Nov","postedRaw":"2026-11-28","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/21528187-550-sqft-1-bhk-apartment-on-rent-in-indira-nagar-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/42a4f519f42c817da603d0e069eec02c","title":"1 BHK semi, 400 sqft, Pullaiah Nilaya Kodihalli Main Rd","area":"Kodihalli","rent":18000,"rentLabel":"₹18,000","deposit":"₹80,000","furnishing":"Semi","size":"400 sqft","floor":"1 of 4","available":"Now","posted":"27 Oct","postedRaw":"2026-10-27","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-kodihalli-bangalore-for-rs-18000/8a9f85839a4aacd2019a4accf14d0619/detail","maps":"https://www.google.com/maps?q=Pullaiah+Nilaya,+Kodihalli+main+road,+behind+Veerabhadra+Swamy+temple,+Bengaluru","band":"u25"},{"id":"https://app.notion.com/4294f519f42c810d9fe7c73bdbd1266c","title":"1 BHK semi builder floor, Kodihalli Main Rd (owner)","area":"Kodihalli","rent":19000,"rentLabel":"₹19,000","deposit":null,"furnishing":"Semi","size":"450 sqft listed / 550 sqft carpet (as shown)","floor":"1 of 4","available":"Now","posted":"1 Dec","postedRaw":"2026-12-01","source":"MagicBricks","tier":"25k","status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-450-Sq-ft-Builder-Floor-Apartment-FOR-Rent-Kodihalli-in-Bangalore&id=4d423837363338363539","maps":"https://www.google.com/maps?q=12.964296107982323,77.64721448071255","band":"u25"},{"id":"https://app.notion.com/4294f519f42c8116b7abf5d0a41b6a9e","title":"1 BHK semi, 550 sqft, Janardana Nilaya Stage 3","area":"Indiranagar","rent":20000,"rentLabel":"₹20,000","deposit":"₹80,000","furnishing":"Semi","size":"550 sqft built-up / 500 sqft carpet","floor":"2 of 4","available":"Now","posted":"24 Nov","postedRaw":"2026-11-24","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/21536533-550-sqft-1-bhk-apartment-on-rent-in-indira-nagar-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c814399d1dcbab04f7c04","title":"1 BHK semi, 600 sqft, 6th Cross Kodihalli Main Rd","area":"Kodihalli","rent":20000,"rentLabel":"₹20,000","deposit":"₹70,000","furnishing":"Semi","size":"600 sqft","floor":"1 of 1 (address also says Ground Floor)","available":"10 Dec","posted":"1 Dec","postedRaw":"2026-12-01","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in--kodihalli-bangalore-for-rs-20000/8aa9a445a231614501a231b3248a2705/detail","maps":"https://www.google.com/maps?q=12.965648444254688,77.64926625572404","band":"u25"},{"id":"https://app.notion.com/4294f519f42c816c9049d0af20b7fa9c","title":"1 BHK semi independent floor, 450 sqft, HAL 3rd Stage","area":"Kodihalli","rent":20000,"rentLabel":"₹20,000","deposit":"₹60,000","furnishing":"Semi","size":"450 sqft","floor":"2 of 3","available":"Now","posted":"12 Nov","postedRaw":"2026-11-12","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/21432339-450-sqft-1-bhk-independent-floor-on-rent-in-kodihalli-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c819e9b25c5f5a2f51a65","title":"1 BHK semi, 700 sqft, Indiranagar Stage 2 / Domlur","area":"Indiranagar","rent":20000,"rentLabel":"₹20,000","deposit":"₹80,000","furnishing":"Semi","size":"700 sqft super built-up","floor":"Ground floor (per description)","available":"Now","posted":"24 Nov","postedRaw":"2026-11-24","source":"MagicBricks","tier":"25k","status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-700-Sq-ft-Residential-House-FOR-Rent-Indira-nagar-Stage-2-in-Bangalore&id=4d423831333838343931","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c81dfa709cf70addd80cf","title":"1 BHK semi, 600 sqft, HAL 2nd Stage near Devi Ram Garden","area":"Kodihalli","rent":20000,"rentLabel":"₹20,000","deposit":"₹70,000","furnishing":"Semi","size":"600 sqft","floor":"1 of 1","available":"Now","posted":"18 Nov","postedRaw":"2026-11-18","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-kodihalli-bangalore-for-rs-20000/8aa9b883a1ed97ba01a1ee8ba04f1c73/detail","maps":"https://www.google.com/maps?q=12.965435112119843,77.64730915839306","band":"u25"},{"id":"https://app.notion.com/4294f519f42c81fb9080c4af5407f987","title":"1 BHK unfurnished, 600 sqft, near Indiranagar Metro","area":"Indiranagar","rent":20000,"rentLabel":"₹20,000","deposit":"₹60,000","furnishing":"Unfurnished","size":"600 sqft","floor":"Ground (shown as 0) of 4","available":"15 Jan","posted":"17 Nov","postedRaw":"2026-11-17","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-20000/8a9ff18288c3e01e0188c3ec1c580478/detail","maps":"https://www.google.com/maps?q=12.97367574889732,77.63949629467035","band":"u25"},{"id":"https://app.notion.com/4294f519f42c81fb9c23cf052214aa1e","title":"1 BHK semi, 600 sqft, Domlur Village","area":"Domlur","rent":20000,"rentLabel":"₹20,000","deposit":"₹70,000","furnishing":"Semi","size":"600 sqft built-up / 575 sqft carpet","floor":"1 of 4","available":"Now","posted":"25 Nov","postedRaw":"2026-11-25","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/21541950-600-sqft-1-bhk-apartment-on-rent-in-domlur-layout-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c81cf8693f8e29a5c3a7b","title":"1 BHK unfurnished, 600 sqft, Motappapalya","area":"Indiranagar","rent":23000,"rentLabel":"₹23,000","deposit":"₹75,000","furnishing":"Unfurnished","size":"600 sqft","floor":"Ground (shown as 0) of 2","available":"Now","posted":"14 Nov","postedRaw":"2026-11-14","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indira-nagar-bangalore-for-rs-23000/8a9f9b827d808672017d809cd99c09e4/detail","maps":"https://www.google.com/maps?q=12.973958884020591,77.63900819878761","band":"u25"},{"id":"https://app.notion.com/42a4f519f42c81cf98ffc9f8ddf83878","title":"1 BHK semi, 600 sqft, Domlur Village","area":"Domlur","rent":23000,"rentLabel":"₹23,000","deposit":"₹1,00,000","furnishing":"Semi","size":"600 sqft built-up / 500 sqft carpet","floor":"1 of 5","available":"Now","posted":"12 Nov","postedRaw":"2026-11-12","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/20718581-600-sqft-1-bhk-apartment-on-rent-in-domlur-layout-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c81078396c8ebd12560e3","title":"1 BHK semi independent floor, Hoysala Nagar","area":"Indiranagar","rent":24000,"rentLabel":"₹24,000","deposit":"₹1,00,000","furnishing":"Semi","size":"450 sqft built-up / 420 sqft carpet","floor":"Ground floor of 1","available":"Now","posted":"28 Nov","postedRaw":"2026-11-28","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/20917835-450-sqft-1-bhk-independent-floor-on-rent-in-indira-nagar-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c8157a953e09851cd348a","title":"1 BHK semi, 600 sqft, Pioneer Regency Kodihalli","area":"Kodihalli","rent":24000,"rentLabel":"₹24,000","deposit":"₹1,00,000","furnishing":"Semi","size":"600 sqft","floor":"Ground (shown as 0) of 2","available":"Now","posted":"29 Nov","postedRaw":"2026-11-29","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-pioneer-regency-kodihalli-bangalore-karnataka-56-bangalore-for-rs-24000/8aa9a984a227b95901a2286208a740eb/detail","maps":"https://www.google.com/maps?q=12.966173,77.647894","band":"u25"},{"id":"https://app.notion.com/4294f519f42c818893a3d55b360244cb","title":"1 BHK semi independent house, 600 sqft, HAL 3rd Stage","area":"Kodihalli","rent":24000,"rentLabel":"₹24,000","deposit":"₹60,000","furnishing":"Semi","size":"600 sqft built-up / 550 sqft carpet","floor":"3rd floor (from description; not in the overview table)","available":"Now","posted":"25 Nov","postedRaw":"2026-11-25","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/21425398-600-sqft-1-bhk-independent-house-on-rent-in-kodihalli-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c81a3ae50fc5e37bf3c5b","title":"1 BHK semi, 631 sqft, 18th Main Kodihalli","area":"Kodihalli","rent":24000,"rentLabel":"₹24,000","deposit":"₹75,000","furnishing":"Semi","size":"631 sqft listed / 600 sqft carpet","floor":"3 of 5","available":"Now","posted":"29 Nov","postedRaw":"2026-11-29","source":"MagicBricks","tier":"25k","status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-631-Sq-ft-Multistorey-Apartment-FOR-Rent-Kodihalli-in-Bangalore&id=4d423837353537333739","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c81f38090d37bd4241949","title":"1 BHK semi, 600 sqft, near Domlur Post Office","area":"Domlur","rent":24000,"rentLabel":"₹24,000","deposit":"₹1,00,000","furnishing":"Semi","size":"600 sqft super built-up","floor":"2nd floor","available":"Now","posted":"25 Nov","postedRaw":"2026-11-25","source":"MagicBricks","tier":"25k","status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-600-Sq-ft-Residential-House-FOR-Rent-Domlur-in-Bangalore&id=4d423830373939353837","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c811abde6d78185cdc4fd","title":"1 BHK semi, 900 sqft, 4th Cross Indiranagar","area":"Indiranagar","rent":25000,"rentLabel":"₹25,000","deposit":"₹70,000","furnishing":"Semi","size":"900 sqft","floor":"Not clearly stated (shown as 0 of 0)","available":"Now","posted":"18 Nov","postedRaw":"2026-11-18","source":"NoBroker","tier":"25k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-25000/8a9f8d8598b1b20d0198b21e4a4430ab/detail","maps":"https://www.google.com/maps?q=12.973997794523601,77.6389715698797","band":"u25"},{"id":"https://app.notion.com/4294f519f42c81688f15fab1105a2ab2","title":"1 BHK semi, 650 sqft, Domlur 1st Stage near EGL","area":"Domlur","rent":25000,"rentLabel":"₹25,000","deposit":"₹1,00,000","furnishing":"Semi","size":"650 sqft built-up / 600 sqft carpet","floor":"2 of 4","available":"Now","posted":"11 Nov","postedRaw":"2026-11-11","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/20660269-650-sqft-1-bhk-apartment-on-rent-in-domlur-layout-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c81a3beaff2018178227b","title":"1 BHK semi, 500 sqft, HAL 3rd Stage Kodihalli","area":"Kodihalli","rent":25000,"rentLabel":"₹25,000","deposit":"₹1,00,000","furnishing":"Semi","size":"500 sqft","floor":"2 of 4","available":"Now","posted":"20 Nov","postedRaw":"2026-11-20","source":"Housing.com","tier":"25k","status":"New","link":"https://housing.com/rent/21517662-500-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","maps":null,"band":"u25"},{"id":"https://app.notion.com/4294f519f42c81d58a47d307e3205c75","title":"1 BHK semi, 650 sqft, EGL Ring Road Domlur","area":"Domlur","rent":25000,"rentLabel":"₹25,000","deposit":"₹75,000","furnishing":"Semi","size":"650 sqft listed / 600 sqft carpet","floor":"2 of 4","available":"Now","posted":"19 Nov","postedRaw":"2026-11-19","source":"MagicBricks","tier":"25k","status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-650-Sq-ft-Builder-Floor-Apartment-FOR-Rent-Domlur-in-Bangalore&id=4d423837343539353833","maps":null,"band":"u25"},{"id":"https://app.notion.com/42a4f519f42c8190bb7ce0f8c00167b4","title":"1 BHK semi, 550 sqft, HAL 3rd Stage Kodihalli","area":"Kodihalli","rent":25500,"rentLabel":"₹25,500","deposit":"₹1,00,000","furnishing":"Semi","size":"550 sqft built-up / 500 sqft carpet","floor":"2 of 5","available":"Now","posted":"20 Nov","postedRaw":"2026-11-20","source":"Housing.com","tier":"30k","status":"New","link":"https://housing.com/rent/21512811-550-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","maps":null,"band":"u30"},{"id":"https://app.notion.com/4294f519f42c81118e2ec015515b3399","title":"1 BHK fully furnished, 614 sqft, Domlur 1st Stage","area":"Domlur","rent":26000,"rentLabel":"₹26,000","deposit":"₹75,000","furnishing":"Fully","size":"614 sqft built-up / 601 sqft carpet","floor":"1 of 5","available":"1 Jan","posted":"16 Nov","postedRaw":"2026-11-16","source":"Housing.com","tier":"30k","status":"New","link":"https://housing.com/rent/21491369-614-sqft-1-bhk-apartment-on-rent-in-domlur-layout-bengaluru","maps":null,"band":"u30"},{"id":"https://app.notion.com/4294f519f42c8113ada3da5674997874","title":"1 BHK semi, 450 sqft, Indiranagar 2nd Stage near Royaloak","area":"Indiranagar","rent":26000,"rentLabel":"₹26,000","deposit":"₹1,00,000","furnishing":"Semi","size":"450 sqft","floor":"3 of 4","available":"1 Jan","posted":"30 Nov","postedRaw":"2026-11-30","source":"NoBroker","tier":"30k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-26000/8aa9b85e9a7d5038019a7d981f5618d9/detail","maps":"https://www.google.com/maps?q=12.9780302,77.63330239999999","band":"u30"},{"id":"https://app.notion.com/4294f519f42c81279fecdcc010bafabc","title":"1 BHK semi builder floor, Indiranagar","area":"Indiranagar","rent":26000,"rentLabel":"₹26,000","deposit":"₹80,000","furnishing":"Semi","size":"1500 sqft listed / 1800 sqft carpet (as shown, may be inconsistent)","floor":"2 of 3","available":"Now","posted":"24 Nov","postedRaw":"2026-11-24","source":"MagicBricks","tier":"30k","status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-1500-Sq-ft-Builder-Floor-Apartment-FOR-Rent-Indira-Nagar-in-Bangalore&id=4d423837353238383031","maps":null,"band":"u30"},{"id":"https://app.notion.com/4294f519f42c81a6bf46c42126365129","title":"1 BHK semi, 500 sqft, 11th Main HAL 3rd Stage","area":"Kodihalli","rent":26000,"rentLabel":"₹26,000","deposit":"₹75,000","furnishing":"Semi","size":"500 sqft","floor":"Ground (shown as 0) of 2","available":"Now","posted":"5 Nov","postedRaw":"2026-11-05","source":"NoBroker","tier":"30k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-1330-11th-main-rd-hal-3rd-stage-kodihalli-bengaluru-karnataka-560008-india-bangalore-for-rs-26000/8aa9b284a1ab7cd701a1abaf04b41a6b/detail","maps":"https://www.google.com/maps?q=12.967747337240121,77.65131790190935","band":"u30"},{"id":"https://app.notion.com/4294f519f42c8131bbf8dae64b31a905","title":"1 BHK semi, 800 sqft, 80 Feet Road near BSNL","area":"Indiranagar","rent":26500,"rentLabel":"₹26,500","deposit":"₹2,50,000","furnishing":"Semi","size":"800 sqft","floor":"2 of 3","available":"Now","posted":"25 Nov","postedRaw":"2026-11-25","source":"NoBroker","tier":"30k","status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-26500/ff8081814eb4c278014eb552f576046b/detail","maps":"https://www.google.com/maps?q=12.969317,77.647418","band":"u30"},{"id":"https://app.notion.com/42a4f519f42c81ffacf8e68e2f6d4e98","title":"1 BHK semi, 800 sqft, HAL 3rd Stage Kodihalli (floor 3)","area":"Kodihalli","rent":28000,"rentLabel":"₹28,000","deposit":"₹80,000","furnishing":"Semi","size":"800 sqft built-up / 750 sqft carpet","floor":"3 of 4","available":"Now","posted":"1 Dec","postedRaw":"2026-12-01","source":"Housing.com","tier":"30k","status":"New","link":"https://housing.com/rent/21582794-800-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","maps":null,"band":"u30"},{"id":"https://app.notion.com/4294f519f42c810c9563faefb5ada6c1","title":"1 BHK semi, 800 sqft, HAL 3rd Stage Kodihalli","area":"Kodihalli","rent":30000,"rentLabel":"₹30,000","deposit":"₹80,000","furnishing":"Semi","size":"800 sqft built-up / 750 sqft carpet","floor":"2 of 4","available":"Now","posted":"1 Dec","postedRaw":"2026-12-01","source":"Housing.com","tier":"30k","status":"New","link":"https://housing.com/rent/21582322-800-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","maps":null,"band":"u30"},{"id":"https://app.notion.com/4294f519f42c815e9e40f4f327eb9459","title":"1 BHK semi, 600 sqft, Indiranagar Stage 3","area":"Indiranagar","rent":30000,"rentLabel":"₹30,000","deposit":"₹1,20,000","furnishing":"Semi","size":"600 sqft built-up / 500 sqft carpet","floor":"1 of 4","available":"Now","posted":"26 Nov","postedRaw":"2026-11-26","source":"Housing.com","tier":"30k","status":"New","link":"https://housing.com/rent/21548156-600-sqft-1-bhk-apartment-on-rent-in-indira-nagar-bengaluru","maps":null,"band":"u30"}]}</script>
+<script id="data" type="application/json">{"updated":"2 Dec 2026, 3:11 PM IST","leads":[{"area":"Indiranagar","locality":"Appareddipalya near ESI","rent":16000,"rentLabel":"₹16,000","meta":["540 sqft","Semi-furnished","From 31 Dec"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-16000/8a9f91038f77a241018f77a8fb80009f/detail","band":"u25"},{"area":"Kodihalli","locality":"HAL 3rd Stage","rent":17000,"rentLabel":"₹17,000","meta":["500 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21475225-500-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","band":"u25"},{"area":"Kodihalli","locality":"HAL 3rd Stage","rent":18000,"rentLabel":"₹18,000","meta":["400 sqft","Semi-furnished"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-kodihalli-bangalore-for-rs-18000/8a9f913872ffdcbe01730085ded14759/detail","band":"u25"},{"area":"Indiranagar","locality":"H Colony Navavillas","rent":18000,"rentLabel":"₹18,000","meta":["550 sqft","Unfurnished"],"status":"New","link":"https://housing.com/rent/21528187-550-sqft-1-bhk-apartment-on-rent-in-indira-nagar-bengaluru","band":"u25"},{"area":"Kodihalli","locality":"Pullaiah Nilaya Kodihalli Main Rd","rent":18000,"rentLabel":"₹18,000","meta":["400 sqft","Semi-furnished"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-kodihalli-bangalore-for-rs-18000/8a9f85839a4aacd2019a4accf14d0619/detail","band":"u25"},{"area":"Kodihalli","locality":"Main Rd","rent":19000,"rentLabel":"₹19,000","meta":["450 sqft","Semi-furnished"],"status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-450-Sq-ft-Builder-Floor-Apartment-FOR-Rent-Kodihalli-in-Bangalore&id=4d423837363338363539","band":"u25"},{"area":"Indiranagar","locality":"Janardana Nilaya Stage 3","rent":20000,"rentLabel":"₹20,000","meta":["550 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21536533-550-sqft-1-bhk-apartment-on-rent-in-indira-nagar-bengaluru","band":"u25"},{"area":"Kodihalli","locality":"6th Cross Kodihalli Main Rd","rent":20000,"rentLabel":"₹20,000","meta":["600 sqft","Semi-furnished","From 10 Dec"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in--kodihalli-bangalore-for-rs-20000/8aa9a445a231614501a231b3248a2705/detail","band":"u25"},{"area":"Kodihalli","locality":"HAL 3rd Stage","rent":20000,"rentLabel":"₹20,000","meta":["450 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21432339-450-sqft-1-bhk-independent-floor-on-rent-in-kodihalli-bengaluru","band":"u25"},{"area":"Indiranagar","locality":"Stage 2 / Domlur","rent":20000,"rentLabel":"₹20,000","meta":["700 sqft","Semi-furnished"],"status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-700-Sq-ft-Residential-House-FOR-Rent-Indira-nagar-Stage-2-in-Bangalore&id=4d423831333838343931","band":"u25"},{"area":"Kodihalli","locality":"HAL 2nd Stage near Devi Ram Garden","rent":20000,"rentLabel":"₹20,000","meta":["600 sqft","Semi-furnished"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-kodihalli-bangalore-for-rs-20000/8aa9b883a1ed97ba01a1ee8ba04f1c73/detail","band":"u25"},{"area":"Indiranagar","locality":"near Indiranagar Metro","rent":20000,"rentLabel":"₹20,000","meta":["600 sqft","Unfurnished","From 15 Jan"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-20000/8a9ff18288c3e01e0188c3ec1c580478/detail","band":"u25"},{"area":"Domlur","locality":"Domlur Village","rent":20000,"rentLabel":"₹20,000","meta":["600 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21541950-600-sqft-1-bhk-apartment-on-rent-in-domlur-layout-bengaluru","band":"u25"},{"area":"Indiranagar","locality":"Motappapalya","rent":23000,"rentLabel":"₹23,000","meta":["600 sqft","Unfurnished"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indira-nagar-bangalore-for-rs-23000/8a9f9b827d808672017d809cd99c09e4/detail","band":"u25"},{"area":"Domlur","locality":"Domlur Village","rent":23000,"rentLabel":"₹23,000","meta":["600 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/20718581-600-sqft-1-bhk-apartment-on-rent-in-domlur-layout-bengaluru","band":"u25"},{"area":"Indiranagar","locality":"Hoysala Nagar","rent":24000,"rentLabel":"₹24,000","meta":["450 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/20917835-450-sqft-1-bhk-independent-floor-on-rent-in-indira-nagar-bengaluru","band":"u25"},{"area":"Kodihalli","locality":"Pioneer Regency","rent":24000,"rentLabel":"₹24,000","meta":["600 sqft","Semi-furnished"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-pioneer-regency-kodihalli-bangalore-karnataka-56-bangalore-for-rs-24000/8aa9a984a227b95901a2286208a740eb/detail","band":"u25"},{"area":"Kodihalli","locality":"HAL 3rd Stage","rent":24000,"rentLabel":"₹24,000","meta":["600 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21425398-600-sqft-1-bhk-independent-house-on-rent-in-kodihalli-bengaluru","band":"u25"},{"area":"Kodihalli","locality":"18th Main","rent":24000,"rentLabel":"₹24,000","meta":["631 sqft","Semi-furnished"],"status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-631-Sq-ft-Multistorey-Apartment-FOR-Rent-Kodihalli-in-Bangalore&id=4d423837353537333739","band":"u25"},{"area":"Domlur","locality":"near Domlur Post Office","rent":24000,"rentLabel":"₹24,000","meta":["600 sqft","Semi-furnished"],"status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-600-Sq-ft-Residential-House-FOR-Rent-Domlur-in-Bangalore&id=4d423830373939353837","band":"u25"},{"area":"Indiranagar","locality":"4th Cross","rent":25000,"rentLabel":"₹25,000","meta":["900 sqft","Semi-furnished"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-25000/8a9f8d8598b1b20d0198b21e4a4430ab/detail","band":"u25"},{"area":"Domlur","locality":"1st Stage near EGL","rent":25000,"rentLabel":"₹25,000","meta":["650 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/20660269-650-sqft-1-bhk-apartment-on-rent-in-domlur-layout-bengaluru","band":"u25"},{"area":"Kodihalli","locality":"HAL 3rd Stage","rent":25000,"rentLabel":"₹25,000","meta":["500 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21517662-500-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","band":"u25"},{"area":"Domlur","locality":"EGL Ring Road","rent":25000,"rentLabel":"₹25,000","meta":["650 sqft","Semi-furnished"],"status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-650-Sq-ft-Builder-Floor-Apartment-FOR-Rent-Domlur-in-Bangalore&id=4d423837343539353833","band":"u25"},{"area":"Kodihalli","locality":"HAL 3rd Stage","rent":25500,"rentLabel":"₹25,500","meta":["550 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21512811-550-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","band":"u30"},{"area":"Domlur","locality":"1st Stage","rent":26000,"rentLabel":"₹26,000","meta":["614 sqft","Furnished","From 1 Jan"],"status":"New","link":"https://housing.com/rent/21491369-614-sqft-1-bhk-apartment-on-rent-in-domlur-layout-bengaluru","band":"u30"},{"area":"Indiranagar","locality":"2nd Stage near Royaloak","rent":26000,"rentLabel":"₹26,000","meta":["450 sqft","Semi-furnished","From 1 Jan"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-26000/8aa9b85e9a7d5038019a7d981f5618d9/detail","band":"u30"},{"area":"Indiranagar","locality":"Builder floor","rent":26000,"rentLabel":"₹26,000","meta":["Semi-furnished"],"status":"New","link":"https://www.magicbricks.com/propertyDetails/1-BHK-1500-Sq-ft-Builder-Floor-Apartment-FOR-Rent-Indira-Nagar-in-Bangalore&id=4d423837353238383031","band":"u30"},{"area":"Kodihalli","locality":"11th Main HAL 3rd Stage","rent":26000,"rentLabel":"₹26,000","meta":["500 sqft","Semi-furnished"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-1330-11th-main-rd-hal-3rd-stage-kodihalli-bengaluru-karnataka-560008-india-bangalore-for-rs-26000/8aa9b284a1ab7cd701a1abaf04b41a6b/detail","band":"u30"},{"area":"Indiranagar","locality":"80 Feet Road near BSNL","rent":26500,"rentLabel":"₹26,500","meta":["800 sqft","Semi-furnished"],"status":"New","link":"https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-indiranagar-bangalore-for-rs-26500/ff8081814eb4c278014eb552f576046b/detail","band":"u30"},{"area":"Kodihalli","locality":"HAL 3rd Stage","rent":28000,"rentLabel":"₹28,000","meta":["800 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21582794-800-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","band":"u30"},{"area":"Kodihalli","locality":"HAL 3rd Stage","rent":30000,"rentLabel":"₹30,000","meta":["800 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21582322-800-sqft-1-bhk-apartment-on-rent-in-kodihalli-bengaluru","band":"u30"},{"area":"Indiranagar","locality":"Stage 3","rent":30000,"rentLabel":"₹30,000","meta":["600 sqft","Semi-furnished"],"status":"New","link":"https://housing.com/rent/21548156-600-sqft-1-bhk-apartment-on-rent-in-indira-nagar-bengaluru","band":"u30"}]}</script>
 <script>
-const { updated, leads } = JSON.parse(document.getElementById("data").textContent);
+const { leads } = JSON.parse(document.getElementById("data").textContent);
 const state = { area: "All", band: "All", status: "Active" };
-const groups = [
-  { key: "area", label: "Area", opts: ["All", "Indiranagar", "Domlur", "Kodihalli"] },
-  { key: "band", label: "Rent", opts: [["All", "All"], ["u25", "Under ₹25k"], ["u30", "₹25k to 30k"]] },
-  { key: "status", label: "Status", opts: [["Active", "Active"], ["New", "New"], ["Shortlisted", "Shortlisted"], ["Contacted", "Contacted"], ["Dropped", "Dropped"], ["All", "All"]] },
-];
 const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
 
+const segs = [
+  { key: "area", label: "Area", opts: [["All", "All areas"], ["Indiranagar", "Indiranagar"], ["Domlur", "Domlur"], ["Kodihalli", "Kodihalli"]] },
+  { key: "band", label: "Rent", opts: [["All", "Any rent"], ["u25", "Under ₹25k"], ["u30", "₹25k to 30k"]] },
+];
+const statuses = [["Active", "Active"], ["New", "New"], ["Shortlisted", "Shortlisted"], ["Contacted", "Contacted"], ["Dropped", "Dropped"], ["All", "All statuses"]];
+
 const filters = document.getElementById("filters");
-for (const g of groups) {
-  const wrap = el("div", "group"); wrap.setAttribute("role", "group"); wrap.setAttribute("aria-label", g.label);
-  wrap.append(el("span", "group-label", g.label));
-  for (const o of g.opts) {
-    const [val, label] = Array.isArray(o) ? o : [o, o];
+for (const g of segs) {
+  const wrap = el("div", "seg"); wrap.setAttribute("role", "group"); wrap.setAttribute("aria-label", g.label);
+  for (const [val, label] of g.opts) {
     const b = el("button", "chip", label); b.type = "button"; b.dataset.k = g.key; b.dataset.v = val;
     b.addEventListener("click", () => { state[g.key] = val; render(); });
     wrap.append(b);
   }
   filters.append(wrap);
 }
+const sel = el("select", "select"); sel.setAttribute("aria-label", "Status");
+for (const [v, l] of statuses) { const o = el("option", null, l); o.value = v; sel.append(o); }
+sel.addEventListener("change", () => { state.status = sel.value; render(); });
+filters.append(sel);
+document.getElementById("reset").addEventListener("click", () => { Object.assign(state, { area: "All", band: "All", status: "Active" }); render(); });
+
+function card(l) {
+  const li = el("li");
+  const a = el("a", "card" + (l.status === "Dropped" ? " dropped" : "")); a.href = l.link; a.target = "_blank"; a.rel = "noopener noreferrer";
+  const row = el("div", "row");
+  row.append(el("p", "rent", l.rentLabel || "n/a"));
+  const st = el("p", "status s-" + l.status);
+  if (l.status !== "New") st.append(el("span", null, l.status)); else st.append(el("span", "sr", "New"));
+  row.append(st);
+  a.append(row, el("p", "where", l.area));
+  if (l.locality) a.append(el("p", "loc", l.locality));
+  if (l.meta.length) { const m = el("p", "meta"); l.meta.forEach((t, i) => { if (i) m.append(" · "); m.append(el("span", null, t)); }); a.append(m); }
+  a.append(el("span", "sr", " Opens the listing in a new tab"));
+  li.append(a); return li;
+}
 
 function render() {
   for (const b of filters.querySelectorAll(".chip")) b.setAttribute("aria-pressed", String(state[b.dataset.k] === b.dataset.v));
+  sel.value = state.status;
   const shown = leads.filter((l) =>
     (state.area === "All" || l.area === state.area) &&
     (state.band === "All" || l.band === state.band) &&
     (state.status === "All" ? true : state.status === "Active" ? l.status !== "Dropped" : l.status === state.status));
-  const grid = document.getElementById("grid"); grid.replaceChildren();
-  for (const l of shown) {
-    const li = el("li", "card" + (l.status === "Dropped" ? " dropped" : ""));
-    const top = el("div", "top");
-    top.append(el("span", null, l.area), el("span", "status s-" + l.status, l.status));
-    const rent = el("p", "rent", l.rentLabel || "Rent n/a"); rent.append(el("small", null, " /mo"));
-    const a = el("a", "go", l.title); a.href = l.link; a.target = "_blank"; a.rel = "noopener noreferrer";
-    const t = el("p", "title"); t.append(a);
-    const dl = el("dl");
-    const add = (k, v) => { if (v) { dl.append(el("dt", null, k), el("dd", null, v)); } };
-    add("Deposit", l.deposit); add("Size", l.size && l.size.split(" built")[0].split(" listed")[0]); add("Furnishing", l.furnishing);
-    add("Available", l.available); add("Posted", l.posted); add("Floor", l.floor && l.floor.split(" (")[0]);
-    const foot = el("div", "foot");
-    foot.append(el("span", null, l.source + (l.tier && l.tier.startsWith("Fallback") ? " · Fallback" : "")));
-    if (l.maps) { const m = el("a", "map", "Map"); m.href = l.maps; m.target = "_blank"; m.rel = "noopener noreferrer"; foot.append(m); }
-    li.append(top, rent, t, dl, foot); grid.append(li);
-  }
+  document.getElementById("grid").replaceChildren(...shown.map(card));
   document.getElementById("empty").hidden = shown.length > 0;
-  const live = leads.filter((l) => l.status !== "Dropped");
-  document.getElementById("sub").textContent =
-    live.length + " active · " + live.filter((l) => l.band === "u25").length + " under ₹25k · showing " + shown.length + " · updated " + updated;
+  document.getElementById("count").textContent = shown.length + (shown.length === 1 ? " flat" : " flats");
 }
 render();
 </script>
